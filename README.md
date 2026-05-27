@@ -392,6 +392,3 @@ Aggregated source map: [`scientific_research_methodology_references.md`](scienti
 
 MIT for the skill source and tooling. Cited works retain their original copyright.
 
-## Credits
-
-Built with the [`skill-creator`](https://github.com/anthropics/agent-skills) iterative loop. Methodological grounding inspired by Campbell & Stanley, Shadish-Cook-Campbell, Box-Hunter-Hunter, and the EQUATOR Network reporting community.
