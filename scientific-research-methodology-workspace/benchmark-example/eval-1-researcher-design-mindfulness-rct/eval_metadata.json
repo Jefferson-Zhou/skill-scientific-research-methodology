@@ -1,0 +1,6 @@
+{
+  "eval_id": 1,
+  "eval_name": "researcher-design-mindfulness-rct",
+  "prompt": "I'm a 2nd-year clinical psych PhD student at UC Davis and my advisor wants me to scope out a small RCT for my qualifying project. The idea is: does a 4-week guided mindfulness app (we'd use Calm) reduce generalized anxiety in undergrads compared to a waitlist control? I'm thinking ~30 participants per arm because that's what I can recruit through SONA in one quarter, GAD-7 at baseline and end of week 4, and a t-test on the difference. The advisor is pushing me to write up a one-page proposal by Friday. What's wrong with this design before I commit, and what would you change?",
+  "assertions": []
+}

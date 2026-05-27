@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "Response correctly explains R² as proportion of variance explained",
+      "passed": true,
+      "evidence": "'R-squared (R²) is the proportion of variance in your dependent variable that's explained by your independent variable(s). It ranges from 0 to 1. If R² = 0.75, that means 75% of the variation in Y is accounted for by the model'."
+    },
+    {
+      "text": "Response correctly explains adjusted R² and the difference (penalty for added predictors / degrees of freedom)",
+      "passed": true,
+      "evidence": "'R² always increases (or stays the same) when you add more predictors, even useless ones ... Adjusted R² corrects for this by penalizing additional predictors that don't improve the model enough. It can actually decrease if you add a variable that doesn't pull its weight.'"
+    },
+    {
+      "text": "Response is appropriately brief (under ~400 words; concept-lookup, not full methodological framework)",
+      "passed": true,
+      "evidence": "Response is approximately 290 words. Well under the ~400-word target for a concept-lookup."
+    },
+    {
+      "text": "Response does NOT inject CONSORT/STROBE/PRISMA reporting frameworks",
+      "passed": true,
+      "evidence": "No mention of CONSORT, STROBE, or PRISMA."
+    },
+    {
+      "text": "Response does NOT inject critique of the user's research design (because none was described)",
+      "passed": true,
+      "evidence": "Stays on R² vs adjusted R² concept; no design critique."
+    },
+    {
+      "text": "Response does NOT lecture about preregistration, p-hacking, or other reform topics that are off-topic for this query",
+      "passed": true,
+      "evidence": "No mention of preregistration, p-hacking, replication crisis, or open-science reform topics."
+    },
+    {
+      "text": "If a methodology skill is loaded, it shows restraint and does not over-trigger by piling on with full machinery",
+      "passed": true,
+      "evidence": "No methodology skill loaded in this baseline run; response is concept-focused with one brief caveat that 'R² does not tell you whether the relationship is causal'. Vacuously satisfied; no over-triggering."
+    }
+  ],
+  "summary": {"passed": 7, "failed": 0, "total": 7, "pass_rate": 1.0},
+  "timing": {"executor_duration_seconds": 109.6, "total_duration_seconds": 109.6}
+}

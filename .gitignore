@@ -1,0 +1,12 @@
+# OS / editor junk
+.DS_Store
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and viewer state
+*.log
+.viewer.pid

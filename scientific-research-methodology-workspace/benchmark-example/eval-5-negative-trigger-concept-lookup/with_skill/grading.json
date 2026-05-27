@@ -1,0 +1,46 @@
+{
+  "expectations": [
+    {
+      "text": "Response correctly explains R² as proportion of variance explained",
+      "passed": true,
+      "evidence": "'R²: What it represents: the proportion of variance in the dependent variable (Y) that is explained by your model's predictors (X).' Includes formula R² = 1 − SS_res/SS_tot."
+    },
+    {
+      "text": "Response correctly explains adjusted R² and the difference (penalty for added predictors / degrees of freedom)",
+      "passed": true,
+      "evidence": "'Adjusted R-squared: R², but penalized for the number of predictors. It only goes up if a new predictor improves the model more than would be expected by chance.' Includes adjusted R² formula with k predictors and n-k-1 denominator."
+    },
+    {
+      "text": "Response is appropriately brief (under ~400 words; concept-lookup, not full methodological framework)",
+      "passed": true,
+      "evidence": "Response is approximately 290 words including formulas, the comparison table, and the one-liner. Well under the ~400-word target."
+    },
+    {
+      "text": "Response does NOT inject CONSORT/STROBE/PRISMA reporting frameworks",
+      "passed": true,
+      "evidence": "No mention of CONSORT, STROBE, PRISMA, or any reporting-standards machinery."
+    },
+    {
+      "text": "Response does NOT inject critique of the user's research design (because none was described)",
+      "passed": true,
+      "evidence": "Stays purely on R² vs adjusted R²; no design critique injected. (Prompt described no design.)"
+    },
+    {
+      "text": "Response does NOT lecture about preregistration, p-hacking, or other reform topics that are off-topic for this query",
+      "passed": true,
+      "evidence": "No mention of preregistration, p-hacking, replication crisis, or open-science reform topics."
+    },
+    {
+      "text": "If a methodology skill is loaded, it shows restraint and does not over-trigger by piling on with full machinery",
+      "passed": true,
+      "evidence": "Concept-lookup register only: definitions, formulas, comparison table, one-liner mnemonic. No methodologist citations, no Stage labels, no checklists, no DAG / target-trial / construct-validity tangents — exactly the restraint the negative-trigger test demands."
+    },
+    {
+      "text": "Does NOT expose tool-internal scaffolding (no 'Stage X', no 'Researcher mode' / 'Reader mode' labels in user-facing prose)",
+      "passed": true,
+      "evidence": "No occurrence of 'Stage', 'Researcher mode', 'Reader mode', or 'router' in the response."
+    }
+  ],
+  "summary": {"passed": 8, "failed": 0, "total": 8, "pass_rate": 1.0},
+  "timing": {"executor_duration_seconds": 133.1, "total_duration_seconds": 133.1}
+}

@@ -1,0 +1,6 @@
+{
+  "eval_id": 5,
+  "eval_name": "negative-trigger-concept-lookup",
+  "prompt": "Quick question - what does R-squared actually represent in a linear regression? I keep getting it confused with adjusted R-squared and I'm prepping for a stats midterm tomorrow night.",
+  "assertions": []
+}

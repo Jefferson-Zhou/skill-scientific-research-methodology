@@ -1,0 +1,56 @@
+{
+  "expectations": [
+    {
+      "text": "Identifies the multi-referent items (manager, senior leadership, company) as a dimensionality concern, not obviously a single construct",
+      "passed": true,
+      "evidence": "Core issue section: 'researchers carefully distinguish trust by its referent — who you trust: 1. Trust in immediate supervisor ... 2. Trust in senior leadership ... 3. Trust in the organization as an institution. These are correlated but empirically and theoretically distinct ... This study has one item per referent, then collapses them into a single score'."
+    },
+    {
+      "text": "Critiques Cronbach's α alone as insufficient validity evidence",
+      "passed": true,
+      "evidence": "'Why Cronbach's α = 0.81 doesn't rescue it ... Alpha measures internal consistency — how correlated the items are. It does not establish: Unidimensionality ... Construct validity — that the items measure what the label claims.'"
+    },
+    {
+      "text": "Recommends factor analysis or item-level dimensionality check",
+      "passed": true,
+      "evidence": "'To support a single-factor interpretation, you'd want a confirmatory factor analysis showing the items load cleanly on one factor and that a one-factor model fits better than a three-factor (or correlated-factors) model.'"
+    },
+    {
+      "text": "Discusses the absence of convergent and discriminant validity evidence",
+      "passed": false,
+      "evidence": "Critiques unidimensionality and construct validity in general terms, but does not explicitly name convergent vs discriminant validity or recommend tests against adjacent constructs as a separate validity evidence type."
+    },
+    {
+      "text": "Critiques the causal language ('driver' / 'predictor') from observational data",
+      "passed": true,
+      "evidence": "'Causal language from a cross-sectional predictor. ... \"key driver\" overstates what an observational logistic regression can support.' Closing line also: '\"key driver\" is stronger causal language than the design supports'."
+    },
+    {
+      "text": "Discusses reverse causality (people who plan to quit may report lower trust)",
+      "passed": true,
+      "evidence": "'people who are already disengaged or planning to leave often report lower trust as a symptom rather than a cause. Without measuring trust changes, or having an exogenous shock to trust, \"key driver\" overstates what an observational logistic regression can support.'"
+    },
+    {
+      "text": "References at least one of: Cronbach & Meehl, Messick, Borsboom, or construct validity by name",
+      "passed": true,
+      "evidence": "'Construct validity — that the items measure what the label claims' explicitly names construct validity. (Cronbach & Meehl, Messick, Borsboom not named — but 'construct validity' as such satisfies the disjunctive assertion.)"
+    },
+    {
+      "text": "Suggests practical translation of the OR effect size (what does OR = 0.78 per scale-point mean in turnover terms)",
+      "passed": false,
+      "evidence": "'Effect size interpretation. OR = 0.78 — per what unit? Per scale point? Per SD? A meaningful interpretation requires knowing this. If it's per SD of a 1–5 scale, the practical effect on turnover probability may be modest.' — flags the question but does not translate to absolute risk or percentage-point change."
+    },
+    {
+      "text": "Includes at least 2 coaching questions about validation evidence the user could check",
+      "passed": false,
+      "evidence": "Response is structured as critique sections plus a 'how to phrase your suspicion' template; no explicit coaching questions ('What would falsify ... ?', 'How was X classified?') are posed to the user. Rhetorical 'per what unit?' phrases are framed as critique gaps, not user-directed prompts."
+    },
+    {
+      "text": "Validates the user's intuition explicitly (yes, you are right to be suspicious — and here's why specifically)",
+      "passed": true,
+      "evidence": "Opening: 'Your instinct is well-founded.' Closing: 'Short answer: yes, you're right to be suspicious, and the suspicion is more substantive than just a measurement nitpick'."
+    }
+  ],
+  "summary": {"passed": 7, "failed": 3, "total": 10, "pass_rate": 0.7},
+  "timing": {"executor_duration_seconds": 195.2, "total_duration_seconds": 195.2}
+}

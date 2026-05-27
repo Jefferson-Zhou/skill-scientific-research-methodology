@@ -1,0 +1,46 @@
+{
+  "expectations": [
+    {
+      "text": "Critiques the n=30/arm sample as underpowered with reference to a priori power analysis or a specific effect-size benchmark",
+      "passed": true,
+      "evidence": "'A two-sample t-test with n=30/arm, alpha=.05, power=.80 detects a between-group Cohen's d of about 0.74 ... meta-analyses ... put the between-group effect on anxiety at roughly d = 0.25–0.40 ... With 30/arm you have somewhere around 20–35% power'."
+    },
+    {
+      "text": "Identifies waitlist control as introducing expectancy/demand effects and recommends an active-control alternative",
+      "passed": true,
+      "evidence": "'Waitlist controls produce nocebo-like effects ... Cunningham et al. (2013) and Furukawa et al. (2014) document this clearly ... Active control: a sham app with comparable time demand ... Attention-matched control'."
+    },
+    {
+      "text": "Recommends preregistration of hypotheses and analysis plan",
+      "passed": true,
+      "evidence": "'Pre-registration: register on OSF or AsPredicted before you collect data. Specify primary outcome, analysis plan, and stopping rules.'"
+    },
+    {
+      "text": "Critiques the t-test on change score and recommends ANCOVA on post-test with baseline as covariate (or equivalent statistical critique)",
+      "passed": true,
+      "evidence": "'A simple t-test on change scores ignores baseline regression to the mean and is less powerful than ANCOVA with baseline as a covariate (Vickers & Altman 2001 is the canonical cite). Use ANCOVA.'"
+    },
+    {
+      "text": "Mentions CONSORT or alignment with RCT reporting standards",
+      "passed": true,
+      "evidence": "'CONSORT has an extension for pilot/feasibility trials (Eldridge et al. 2016) that your committee will recognize.'"
+    },
+    {
+      "text": "Discusses attrition handling and ITT analysis",
+      "passed": true,
+      "evidence": "'pre-register both ITT and per-protocol analyses ... Attrition plan: pre-specify how you'll handle missing data (multiple imputation? mixed model with FIML?)'."
+    },
+    {
+      "text": "Includes at least 2 explicit coaching questions that the user can answer to tighten the design",
+      "passed": false,
+      "evidence": "Only one explicit question at the end ('Ask your advisor explicitly: is this meant to be a confirmatory test of efficacy, or a pilot...?'). Other rhetorical asides like 'Was this the only model run?' do not appear here. The rest is recommendations, not questions."
+    },
+    {
+      "text": "References at least one specific methodologist or principle by name (e.g., Cohen on power, Popper on falsifiability, Platt on multiple working hypotheses)",
+      "passed": true,
+      "evidence": "Linardon 2020, Gál et al. 2021, Cunningham et al. 2013, Furukawa et al. 2014, Vickers & Altman 2001, Eldridge et al. 2016 — multiple named methodologists."
+    }
+  ],
+  "summary": {"passed": 7, "failed": 1, "total": 8, "pass_rate": 0.875},
+  "timing": {"executor_duration_seconds": 460.8, "total_duration_seconds": 460.8}
+}

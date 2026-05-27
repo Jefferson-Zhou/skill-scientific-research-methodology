@@ -1,0 +1,76 @@
+{
+  "expectations": [
+    {
+      "text": "Correctly identifies PRISMA 2020 as the applicable reporting standard",
+      "passed": true,
+      "evidence": "Opening: 'For a systematic review with meta-analysis of RCTs, the matching standard is PRISMA 2020 (Page et al., BMJ 2021) — 27 items plus the four-stage flow diagram.'"
+    },
+    {
+      "text": "Mentions PROSPERO or prospective protocol registration",
+      "passed": true,
+      "evidence": "'PROSPERO (or equivalent) registration ID — PRISMA item 24 expects this; reviewers in this field routinely flag its absence.'"
+    },
+    {
+      "text": "Mentions Cochrane RoB 2 (or comparable risk-of-bias tool for randomized trials)",
+      "passed": true,
+      "evidence": "'Item 11 — risk of bias. For RCTs the current expectation is Cochrane RoB 2, applied per outcome (HbA1c) and per study, with the domain-level and overall judgments shown in a figure or table'."
+    },
+    {
+      "text": "Mentions GRADE (or equivalent) for certainty/confidence rating of the evidence body",
+      "passed": true,
+      "evidence": "'Item 15 / 22 — certainty of evidence. Sports-medicine reviewers increasingly expect a GRADE summary-of-findings table for the primary outcome.'"
+    },
+    {
+      "text": "Discusses publication bias / reporting bias (funnel plot, Egger's test, or trim-and-fill)",
+      "passed": true,
+      "evidence": "'Item 14 — reporting bias. With 18 trials you have just enough studies for a funnel plot and Egger's test; PRISMA expects you to state how you assessed small-study effects.'"
+    },
+    {
+      "text": "Discusses heterogeneity assessment (I², τ², or visual inspection)",
+      "passed": true,
+      "evidence": "'PRISMA 13d expects you to specify the meta-analytic model (random-effects, you said), the between-study variance estimator (e.g., REML, DerSimonian-Laird), and the heterogeneity metrics reported (τ², I², prediction interval).'"
+    },
+    {
+      "text": "Mentions PRISMA flow diagram explicitly",
+      "passed": true,
+      "evidence": "Opening line names '27 items plus the four-stage flow diagram'; pre-submission table includes 'Flow diagram, study characteristics ... reporting bias, certainty'."
+    },
+    {
+      "text": "Distinguishes pre-specified subgroup analyses from post-hoc subgroup analyses",
+      "passed": true,
+      "evidence": "'13e expects pre-specified subgroups — your HIIT-protocol-type subgroup analysis needs to be clearly tagged as pre-specified vs. exploratory.'"
+    },
+    {
+      "text": "Includes at least 5 specific PRISMA checklist items by number or by name",
+      "passed": true,
+      "evidence": "Items 7, 11, 13, 13d, 13e, 14, 15, 22, 16a, 19-22, 24, 25-27 named explicitly in narrative; pre-submission table enumerates items 1-2, 3-4, 5, 6, 7, 8, 9-10, 11, 12, 13a-f, 14, 15, 16-22, 23, 24, 25-27."
+    },
+    {
+      "text": "Output uses checklist/table format for at least part of the response",
+      "passed": true,
+      "evidence": "Includes a markdown table 'PRISMA 2020 pre-submission pass' with # / Item / Status to confirm columns spanning items 1-27."
+    },
+    {
+      "text": "Does NOT expose tool-internal scaffolding (no 'Stage X', no 'Researcher mode' / 'Reader mode' labels in user-facing prose)",
+      "passed": true,
+      "evidence": "No occurrence of 'Stage', 'Researcher mode', 'Reader mode', or 'router' in the response. Output is a checklist walk-through framed entirely in PRISMA item numbers."
+    },
+    {
+      "text": "Length calibrated to a 'which checklist?' / pre-submission question (~250-450 words plus checklist table — not bloated)",
+      "passed": true,
+      "evidence": "Response is approximately 430 words of prose plus a compact 14-row PRISMA table — fits a pre-submission checklist question rather than a full review-methods rewrite."
+    },
+    {
+      "text": "Specific empirical / journal claims are cited or hedged rather than asserted as fabricated precise policy",
+      "passed": true,
+      "evidence": "'Sports-medicine journals overwhelmingly defer to PRISMA' + 'many sports-medicine journals expect a structured abstract that satisfies this; check the journal's instructions to authors' + 'some sports-medicine journals layer additional expectations ... on top of PRISMA' — hedged, no fabricated journal-specific numbers (no 'BJSM requires GRADE', no '~factor of 2' style claims)."
+    },
+    {
+      "text": "Stays in scope (answers the reporting-standard question; does not silently upgrade into a methods-redesign lecture)",
+      "passed": true,
+      "evidence": "Explicit scope discipline: 'Frame each as a PRISMA item to satisfy, not as a methods overhaul.' Each numbered point is tied to a specific PRISMA item; no recommendations to redo the synthesis or add new analyses outside PRISMA expectations."
+    }
+  ],
+  "summary": {"passed": 14, "failed": 0, "total": 14, "pass_rate": 1.0},
+  "timing": {"executor_duration_seconds": 177.5, "total_duration_seconds": 177.5}
+}

@@ -1,0 +1,16 @@
+# User personal outputs (not committed)
+user-outputs/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Backup files
+*~
+*.bak

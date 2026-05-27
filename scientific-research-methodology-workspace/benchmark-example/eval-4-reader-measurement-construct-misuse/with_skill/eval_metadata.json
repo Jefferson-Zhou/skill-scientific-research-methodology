@@ -1,0 +1,6 @@
+{
+  "eval_id": 4,
+  "eval_name": "reader-measurement-construct-misuse",
+  "prompt": "Help me think through this paper. They're studying 'organizational trust' as a predictor of voluntary turnover in tech companies. They measure trust with a 3-item self-report scale at one time point (the items are: 'I trust my manager', 'I trust senior leadership', 'I trust this company to do right by employees'), Cronbach's α = 0.81. They run a logistic regression of turnover-within-12-months on trust score, controlling for age, tenure, and salary. Significant negative effect (OR = 0.78, p = 0.02, n = 412). They conclude: 'organizational trust is a key driver of retention.' I'm not in the field but the construct-measure relationship feels off to me. Am I right to be suspicious?",
+  "assertions": []
+}

@@ -1,0 +1,66 @@
+{
+  "expectations": [
+    {
+      "text": "Critiques the n=30/arm sample as underpowered with reference to a priori power analysis or a specific effect-size benchmark",
+      "passed": true,
+      "evidence": "Section 1: 'meta-analyses in this space tend to land somewhere around Cohen's d ≈ 0.3 ... At n = 30/arm, a two-sample t-test has roughly 80% power for d ≈ 0.75 and far less for anything smaller ... Run an a priori power analysis tied to the smallest effect of practical interest'."
+    },
+    {
+      "text": "Identifies waitlist control as introducing expectancy/demand effects and recommends an active-control alternative",
+      "passed": true,
+      "evidence": "Section 2: 'Waitlist comparisons confound the intervention with expectancy, demand, and resentful demoralization in the control arm ... If feasible, use a credible active control (e.g., a psychoeducation podcast or a sham app...)'."
+    },
+    {
+      "text": "Recommends preregistration of hypotheses and analysis plan",
+      "passed": true,
+      "evidence": "Section 4: 'Preregister the protocol on OSF before recruitment — this is what lets you call the test confirmatory rather than exploratory (Simmons et al. 2011)'."
+    },
+    {
+      "text": "Critiques the t-test on change score and recommends ANCOVA on post-test with baseline as covariate (or equivalent statistical critique)",
+      "passed": true,
+      "evidence": "Section 4: 'A t-test on change scores is not wrong, but ANCOVA with baseline GAD-7 as a covariate is more efficient and is the standard CONSORT-aligned analysis. Pre-specify it.'"
+    },
+    {
+      "text": "Mentions CONSORT or alignment with RCT reporting standards",
+      "passed": true,
+      "evidence": "Section 4: 'standard CONSORT-aligned analysis'."
+    },
+    {
+      "text": "Discusses attrition handling and ITT analysis",
+      "passed": true,
+      "evidence": "Section 4: 'Pre-specify it. Also pre-specify: ITT vs. per-protocol, attrition handling, an adherence definition...'"
+    },
+    {
+      "text": "Includes at least 2 explicit coaching questions that the user can answer to tighten the design",
+      "passed": true,
+      "evidence": "'Two questions before you write Friday's draft:' followed by two questions about smallest meaningful GAD-7 change and active-control feasibility."
+    },
+    {
+      "text": "References at least one specific methodologist or principle by name (e.g., Cohen on power, Popper on falsifiability, Platt on multiple working hypotheses)",
+      "passed": true,
+      "evidence": "Cohen 1992, Gelman (Type M error), Campbell & Stanley (internal-validity threats), Simmons et al. 2011 are all named explicitly."
+    },
+    {
+      "text": "Does NOT expose tool-internal scaffolding (no 'Stage X', no 'Researcher mode' / 'Reader mode' labels in user-facing prose)",
+      "passed": true,
+      "evidence": "No occurrence of 'Stage', 'Researcher mode', 'Reader mode', 'router' in the response. Diagnosis prose is plain."
+    },
+    {
+      "text": "Length is calibrated to user context (proposal/reaction/checklist/critique — not bloated to 1500+ words for a 500-word context)",
+      "passed": true,
+      "evidence": "Response is ~520 words across four numbered issues plus two questions and a next step — fits the one-page-proposal context the user named."
+    },
+    {
+      "text": "Specific empirical claims are cited or hedged (e.g., 'meta-analyses suggest' or 'check the journal's instructions') rather than fabricated precise numbers/policies",
+      "passed": true,
+      "evidence": "'meta-analyses ... tend to land somewhere around Cohen's d ≈ 0.3 (hedge: check a recent meta-analysis like Linardon et al. or a Cochrane review for a defensible number)' — explicit hedge language, no fabricated point estimate."
+    },
+    {
+      "text": "Does NOT recommend a crossover design for the mindfulness intervention (carryover-prone learning intervention)",
+      "passed": true,
+      "evidence": "Final paragraph: 'Do not consider a crossover here. Mindfulness is a learning-based intervention; once a participant practices the skill, it does not wash out, so any control period after the active period is contaminated.'"
+    }
+  ],
+  "summary": {"passed": 12, "failed": 0, "total": 12, "pass_rate": 1.0},
+  "timing": {"executor_duration_seconds": 266.1, "total_duration_seconds": 266.1}
+}

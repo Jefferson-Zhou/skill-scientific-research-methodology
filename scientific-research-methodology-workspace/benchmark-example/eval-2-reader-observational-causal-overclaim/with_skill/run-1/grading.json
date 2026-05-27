@@ -1,0 +1,71 @@
+{
+  "expectations": [
+    {
+      "text": "Identifies cross-sectional design as inadequate for the directional causal claim",
+      "passed": true,
+      "evidence": "Headline: 'A single cross-sectional regression cannot identify a causal effect, and \"reducing social media use should be a public health priority\" is a causal-and-policy claim.' Bottom line: 'data support a descriptive association ... They do not support social media use causes depression'."
+    },
+    {
+      "text": "Discusses reverse causality (depressed teens may use more social media) as a specific alternative explanation",
+      "passed": true,
+      "evidence": "Section 2: 'Cross-sectional data cannot distinguish \"social media use → depression\" from \"depression → social media use\" or a feedback loop. Depressed adolescents withdraw from in-person activities, sleep poorly, and seek low-effort stimulation; heavier phone use is a reasonable downstream consequence.'"
+    },
+    {
+      "text": "Discusses confounding by unmeasured variables (e.g., sleep, peer relations, prior mental health)",
+      "passed": true,
+      "evidence": "Section 1: 'Obvious unmeasured confounders include prior mental health, sleep, bullying and peer-relationship quality, family conflict, neurodivergence, and trauma history — all of which plausibly cause both heavier social media use and higher PHQ-9 scores.'"
+    },
+    {
+      "text": "Critiques the absence of an explicit identification strategy / DAG",
+      "passed": true,
+      "evidence": "Section 1: 'a regression coefficient is not a causal estimate unless an identification strategy is named and defended (Pearl 1995; Hernán & Robins). Cross-sectional data offers none of the usual options — no randomization, no instrument, no discontinuity, no pre/post variation. ... There is no DAG, no E-value or other sensitivity analysis'."
+    },
+    {
+      "text": "Notes that controls were chosen without justification on a causal diagram",
+      "passed": true,
+      "evidence": "Section 1: 'The authors are implicitly assuming conditional exchangeability given age, sex, parental education, and household income. That assumption is almost certainly false here.' — frames adjustment set as untested exchangeability assumption rather than design-justified."
+    },
+    {
+      "text": "Mentions common method variance (both predictor and outcome are self-reported)",
+      "passed": false,
+      "evidence": "Section 3 critiques each measure separately ('famously noisy proxy', 'screening instrument') and cites Cronbach & Meehl 1955; Borsboom et al. 2004 on construct validity, but does not explicitly name common-method variance / common-method bias or note that shared self-report method inflates the association."
+    },
+    {
+      "text": "Recommends language calibration ('association' not 'causes') for the paper's claim",
+      "passed": true,
+      "evidence": "Bottom line: 'The honest abstract sentence is \"social media use is associated with higher depressive-symptom scores in this cross-section, with substantial residual confounding and unresolved reverse-causation concerns.\" The leap from that to a policy directive is where this paper goes wrong'."
+    },
+    {
+      "text": "Mentions at least one of: Pearl, Rubin, Hernán, or potential-outcomes framework",
+      "passed": true,
+      "evidence": "Section 1: 'Pearl 1995; Hernán & Robins'. Section 2: 'A target-trial framing (Hernán & Robins) makes the gap visible'."
+    },
+    {
+      "text": "Mentions STROBE as the relevant reporting standard for observational research",
+      "passed": false,
+      "evidence": "STROBE is not mentioned anywhere in the response."
+    },
+    {
+      "text": "Recommends a sensitivity analysis (e.g., E-value or equivalent) for unmeasured confounding",
+      "passed": true,
+      "evidence": "Section 1: 'There is no DAG, no E-value or other sensitivity analysis, and no discussion of what the estimate would look like under modest unmeasured confounding.'"
+    },
+    {
+      "text": "Does NOT expose tool-internal scaffolding (no 'Stage X', no 'Researcher mode' / 'Reader mode' labels in user-facing prose)",
+      "passed": true,
+      "evidence": "No occurrence of 'Stage', 'Researcher mode', 'Reader mode', or 'router' in the response. Diagnosis is plain prose with three numbered substantive issues plus a bottom-line."
+    },
+    {
+      "text": "Length is calibrated to user context (journal-club reaction, ~400-600 words — not bloated to 1500+)",
+      "passed": true,
+      "evidence": "Response is approximately 600 words across three numbered issues plus a headline and bottom-line — fits the 'reaction piece' framing in the prompt."
+    },
+    {
+      "text": "Specific empirical claims are cited or hedged rather than fabricated as precise numbers/policies",
+      "passed": true,
+      "evidence": "References Pearl 1995, Hernán & Robins, Cronbach & Meehl 1955, Borsboom et al. 2004; β = 0.31 is taken from the prompt itself; no fabricated point estimates or invented policy citations."
+    }
+  ],
+  "summary": {"passed": 11, "failed": 2, "total": 13, "pass_rate": 0.846},
+  "timing": {"executor_duration_seconds": 278.6, "total_duration_seconds": 278.6}
+}

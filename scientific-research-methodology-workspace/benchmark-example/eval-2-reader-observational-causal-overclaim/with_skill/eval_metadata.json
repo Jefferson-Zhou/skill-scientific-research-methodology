@@ -1,0 +1,6 @@
+{
+  "eval_id": 2,
+  "eval_name": "reader-observational-causal-overclaim",
+  "prompt": "I'm reading a paper that claims 'social media use causes depression in adolescents.' Their data is from a 2022 cross-sectional survey (N≈4,200 US teens, ages 13–17). They regress PHQ-9 scores on self-reported daily hours of social media, controlling for age, sex, parental education, and household income. They report β = 0.31 (p < 0.001) and conclude in the abstract: 'Reducing social media use should be a public health priority for teen mental health.' Walk me through what's wrong here methodologically. I have to write a 500-word reaction piece for our department journal club.",
+  "assertions": []
+}

@@ -1,0 +1,6 @@
+{
+  "eval_id": 3,
+  "eval_name": "reporting-standard-systematic-review",
+  "prompt": "I'm finishing up a systematic review on the effect of high-intensity interval training on HbA1c in adults with type 2 diabetes. We searched PubMed, Embase, and Cochrane Central up to March 2026, screened 1,247 records down to 18 included RCTs, ran a random-effects meta-analysis with subgroup analyses by HIIT protocol type. About to submit to a sports-medicine journal. The journal asks for a reporting checklist. Which one applies, and walk me through what we need to make sure is in the manuscript before submission.",
+  "assertions": []
+}

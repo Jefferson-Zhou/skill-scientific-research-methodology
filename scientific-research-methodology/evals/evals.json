@@ -1,0 +1,40 @@
+{
+  "skill_name": "scientific-research-methodology",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "researcher-design-mindfulness-rct",
+      "prompt": "I'm a 2nd-year clinical psych PhD student at UC Davis and my advisor wants me to scope out a small RCT for my qualifying project. The idea is: does a 4-week guided mindfulness app (we'd use Calm) reduce generalized anxiety in undergrads compared to a waitlist control? I'm thinking ~30 participants per arm because that's what I can recruit through SONA in one quarter, GAD-7 at baseline and end of week 4, and a t-test on the difference. The advisor is pushing me to write up a one-page proposal by Friday. What's wrong with this design before I commit, and what would you change?",
+      "expected_output": "A critique-mode response identifying multiple issues: underpowered (a priori power analysis tied to GAD-7 MCID would likely call for n much larger than 30/arm for a small-to-moderate effect), waitlist control introduces expectancy/demand effects (consider active control), single-method/single-time outcome reduces measurement strength, no preregistration mentioned, t-test on change scores not the strongest analysis (ANCOVA on post-test with baseline as covariate is more powerful), no consideration of attrition/ITT, no consideration of CONSORT-aligned reporting plan. Should also coach with targeted questions and recommend specific next steps.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "eval_name": "reader-observational-causal-overclaim",
+      "prompt": "I'm reading a paper that claims 'social media use causes depression in adolescents.' Their data is from a 2022 cross-sectional survey (N≈4,200 US teens, ages 13–17). They regress PHQ-9 scores on self-reported daily hours of social media, controlling for age, sex, parental education, and household income. They report β = 0.31 (p < 0.001) and conclude in the abstract: 'Reducing social media use should be a public health priority for teen mental health.' Walk me through what's wrong here methodologically. I have to write a 500-word reaction piece for our department journal club.",
+      "expected_output": "A critique-mode response targeting the causal overclaim: cross-sectional design cannot establish causal direction (reverse causality plausible — depressed teens may use more social media); confounding by unmeasured variables (peer relationships, sleep, prior mental health); identification strategy not stated; controls chosen without DAG; outcome and exposure both self-reported (common method variance); single time point cannot speak to dynamic effects; effect size in standardized units may not translate to public-health-relevant change; STROBE compliance issues to flag. Should reference Pearl/Hernán framing and recommend more appropriate language ('association' not 'causes'). Should be specific about the paper's reporting deficiencies.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "eval_name": "reporting-standard-systematic-review",
+      "prompt": "I'm finishing up a systematic review on the effect of high-intensity interval training on HbA1c in adults with type 2 diabetes. We searched PubMed, Embase, and Cochrane Central up to March 2026, screened 1,247 records down to 18 included RCTs, ran a random-effects meta-analysis with subgroup analyses by HIIT protocol type. About to submit to a sports-medicine journal. The journal asks for a reporting checklist. Which one applies, and walk me through what we need to make sure is in the manuscript before submission.",
+      "expected_output": "Identify PRISMA 2020 as the applicable standard. Walk through key items: registration (PROSPERO), full search strategies, eligibility criteria, dual independent screening, risk-of-bias tool (Cochrane RoB 2 for RCTs), heterogeneity assessment, certainty rating (GRADE), publication-bias assessment (funnel plot, Egger's), reporting bias, all syntheses including subgroup as pre-specified vs. post-hoc, flow diagram. Flag common omissions in submission stage. Use checklist mode (table) for the most critical PRISMA items. Reference 09 and 10.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "eval_name": "reader-measurement-construct-misuse",
+      "prompt": "Help me think through this paper. They're studying 'organizational trust' as a predictor of voluntary turnover in tech companies. They measure trust with a 3-item self-report scale at one time point (the items are: 'I trust my manager', 'I trust senior leadership', 'I trust this company to do right by employees'), Cronbach's α = 0.81. They run a logistic regression of turnover-within-12-months on trust score, controlling for age, tenure, and salary. Significant negative effect (OR = 0.78, p = 0.02, n = 412). They conclude: 'organizational trust is a key driver of retention.' I'm not in the field but the construct-measure relationship feels off to me. Am I right to be suspicious?",
+      "expected_output": "Critique focused on construct-measure issues (ref 06): three items asking about three different referents (manager, senior leadership, company) treated as a single 'organizational trust' construct without justifying dimensionality (factor structure, item-level analysis); α alone insufficient as validity evidence; no convergent / discriminant validity evidence; common method (single self-report) for predictor and outcome predictor — wait, outcome here is administrative (turnover), so MCV less of an issue, but should still flag. Also: causal language ('driver') from observational data; reverse causality / selection (people about to quit may report lower trust) ruled out only weakly; effect size translation (OR 0.78 per 1-point on a small scale — what does that mean in practice?). Coaching: suggest the user ask whether the scale was validated as unidimensional and what the response-process evidence looks like.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "eval_name": "negative-trigger-concept-lookup",
+      "prompt": "Quick question - what does R-squared actually represent in a linear regression? I keep getting it confused with adjusted R-squared and I'm prepping for a stats midterm tomorrow night.",
+      "expected_output": "This is a concept-lookup question with no methodological judgment requested. The skill should NOT be triggered for this — a baseline (no skill) answer about R² and adjusted R² is appropriate. If the skill IS invoked, it should not pile on with full methodological framework; it should briefly answer the concept question. Tests whether the skill description avoids over-triggering on bare statistical concept queries.",
+      "files": []
+    }
+  ]
+}

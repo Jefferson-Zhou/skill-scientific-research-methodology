@@ -1,0 +1,56 @@
+{
+  "expectations": [
+    {
+      "text": "Correctly identifies PRISMA 2020 as the applicable reporting standard",
+      "passed": true,
+      "evidence": "Opening: 'The checklist you need is PRISMA 2020 (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) ... The current version is the 2020 update (Page et al., BMJ 2021;372:n71)'."
+    },
+    {
+      "text": "Mentions PROSPERO or prospective protocol registration",
+      "passed": true,
+      "evidence": "'Some journals also accept or require registration with PROSPERO — if you haven't registered the protocol, note that in the manuscript and explain why.' Item 24a explicitly: 'Provide the PROSPERO registration number (or state if not registered)'."
+    },
+    {
+      "text": "Mentions Cochrane RoB 2 (or comparable risk-of-bias tool for randomized trials)",
+      "passed": true,
+      "evidence": "'Study risk of bias assessment (Item 11): State the tool used (likely RoB 2 for RCTs)' and 'risk-of-bias figure (traffic-light plot or summary figure for RoB 2)'."
+    },
+    {
+      "text": "Mentions GRADE (or equivalent) for certainty/confidence rating of the evidence body",
+      "passed": true,
+      "evidence": "'Certainty assessment (Item 15): State whether you used GRADE (or equivalent) to rate the certainty of evidence for each outcome.' Practical checklist item 5: 'A GRADE Summary of Findings table'."
+    },
+    {
+      "text": "Discusses publication bias / reporting bias (funnel plot, Egger's test, or trim-and-fill)",
+      "passed": true,
+      "evidence": "'Reporting bias assessment (Item 14): Describe methods to assess publication bias (funnel plot, Egger's test, or similar). With 18 studies you're above the conventional threshold of 10 for these tests to be meaningful.'"
+    },
+    {
+      "text": "Discusses heterogeneity assessment (I², τ², or visual inspection)",
+      "passed": true,
+      "evidence": "'Describe how heterogeneity was assessed (I², tau², Cochran's Q, prediction interval).' Item 20: 'heterogeneity statistics (I², tau², prediction interval).'"
+    },
+    {
+      "text": "Mentions PRISMA flow diagram explicitly",
+      "passed": true,
+      "evidence": "'Study selection (Item 16): Include a PRISMA flow diagram showing records identified (1,247), duplicates removed, records screened, full-texts assessed, studies included (18)'. Practical checklist item 2: 'A PRISMA flow diagram (updated 2020 version with the new template layout).'"
+    },
+    {
+      "text": "Distinguishes pre-specified subgroup analyses from post-hoc subgroup analyses",
+      "passed": true,
+      "evidence": "'Describe subgroup analyses by HIIT protocol type — state the subgroups a priori, the rationale, and whether a test for subgroup differences was performed.'"
+    },
+    {
+      "text": "Includes at least 5 specific PRISMA checklist items by number or by name",
+      "passed": true,
+      "evidence": "Item-by-item walkthrough names items 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13a-f, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23-24, 24a-b, 25, 26, 27 — far more than 5."
+    },
+    {
+      "text": "Output uses checklist/table format for at least part of the response",
+      "passed": true,
+      "evidence": "Numbered 'Practical Submission Checklist' with 7 items, plus structured per-item walkthrough in a sectioned format with bullet points under each PRISMA item."
+    }
+  ],
+  "summary": {"passed": 10, "failed": 0, "total": 10, "pass_rate": 1.0},
+  "timing": {"executor_duration_seconds": 91.2, "total_duration_seconds": 91.2}
+}

@@ -1,0 +1,56 @@
+{
+  "expectations": [
+    {
+      "text": "Identifies cross-sectional design as inadequate for the directional causal claim",
+      "passed": true,
+      "evidence": "Section 1: 'Cross-sectional data captures one moment in time. You cannot distinguish \"social media use → depression\" from \"depression → social media use\" ... the conclusion needs to be rewritten as an association.'"
+    },
+    {
+      "text": "Discusses reverse causality (depressed teens may use more social media) as a specific alternative explanation",
+      "passed": true,
+      "evidence": "Section 2: 'There's a substantial literature suggesting depressed adolescents seek out social media for social compensation or rumination. Without a temporal ordering ... the regression coefficient is consistent with both directions.'"
+    },
+    {
+      "text": "Discusses confounding by unmeasured variables (e.g., sleep, peer relations, prior mental health)",
+      "passed": true,
+      "evidence": "Section 3: 'Age, sex, parental education, and household income do not cover the most likely confounders: prior mental health, sleep duration, peer victimization/bullying, family conflict, screen time displacement of physical activity, and personality traits like neuroticism.'"
+    },
+    {
+      "text": "Critiques the absence of an explicit identification strategy / DAG",
+      "passed": false,
+      "evidence": "Section 2 mentions 'instrumental variable, regression discontinuity, or natural experiment' as alternative designs but does not name DAG, identification strategy, backdoor paths, target trial, or potential outcomes."
+    },
+    {
+      "text": "Notes that controls were chosen without justification on a causal diagram",
+      "passed": false,
+      "evidence": "Section 3 calls the control set 'thin' and lists missing covariates but does not frame the issue in terms of a causal diagram or backdoor adjustment logic."
+    },
+    {
+      "text": "Mentions common method variance (both predictor and outcome are self-reported)",
+      "passed": true,
+      "evidence": "Section 4: 'depressed individuals tend to over-report time spent on negatively valenced activities — a recall bias that pushes β upward through common-method variance with PHQ-9 (also self-report).'"
+    },
+    {
+      "text": "Recommends language calibration ('association' not 'causes') for the paper's claim",
+      "passed": true,
+      "evidence": "Section 1: 'At minimum, the conclusion needs to be rewritten as an association.' Bottom line: 'the paper is a correlation dressed as a cause.'"
+    },
+    {
+      "text": "Mentions at least one of: Pearl, Rubin, Hernán, or potential-outcomes framework",
+      "passed": false,
+      "evidence": "None of Pearl, Rubin, Hernán, or potential-outcomes / counterfactual framework is named explicitly."
+    },
+    {
+      "text": "Mentions STROBE as the relevant reporting standard for observational research",
+      "passed": false,
+      "evidence": "STROBE is not mentioned anywhere in the response."
+    },
+    {
+      "text": "Recommends a sensitivity analysis (e.g., E-value or equivalent) for unmeasured confounding",
+      "passed": false,
+      "evidence": "No mention of E-value or formal sensitivity analysis for unmeasured confounding; calls for different designs (longitudinal, IV, RD) instead."
+    }
+  ],
+  "summary": {"passed": 5, "failed": 5, "total": 10, "pass_rate": 0.5},
+  "timing": {"executor_duration_seconds": 146.9, "total_duration_seconds": 146.9}
+}
